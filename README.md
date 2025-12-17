@@ -1,0 +1,1 @@
+# bidesh-jatra-privacy-policy
